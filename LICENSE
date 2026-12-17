@@ -21,10 +21,13 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 This licence covers the code in code/, reddit/collage.py and the page scripts.
-The data files in data/ are derived from Historic England, Historic Environment
+The building and statistical files are derived from Historic England, Historic Environment
 Scotland, Cadw, the Department for Communities (Northern Ireland) and the Office
 for National Statistics, and are released under the Open Government Licence v3.0
 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/);
 fields from Wikidata are CC0. The text and figures are released under the
 Creative Commons Attribution 4.0 International licence (CC BY 4.0):
 https://creativecommons.org/licenses/by/4.0/ . See README.md for all sources.
+
+The search and label file (data/places.json) combines OS Open Names and GeoNames. Contains OS data © Crown copyright and database right. Retain the year supplied with your OS Open Names edition. Credit GeoNames under CC BY 4.0 for its place data. The Open Government Licence does not cover the GeoNames contribution.
+https://www.geonames.org/

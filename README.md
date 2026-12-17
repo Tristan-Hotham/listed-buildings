@@ -72,10 +72,14 @@ python3 reddit/collage.py      # collage
 
 ## Licence
 
-Data files: Open Government Licence v3.0 (derived from the sources above; Wikidata-derived fields CC0). Text and figures: CC BY 4.0. Code: MIT. See LICENSE.
+Public body data are under the Open Government Licence v3.0. Wikidata fields are CC0. GeoNames retains CC BY 4.0. Text and figures: CC BY 4.0. Code: MIT. See LICENSE.
 
 ## Citation
 
 Hotham, T. (2026) The Listed Kingdom: every listed building in the United Kingdom by grade, type, date of listing and date of building. Zenodo. https://doi.org/10.5281/zenodo.23761429
 
 I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped prepare the analysis code. I reviewed and checked all text and results.
+
+## Source terms
+
+The search and label file (data/places.json) combines OS Open Names and GeoNames. Contains OS data © Crown copyright and database right. Retain the year supplied with your OS Open Names edition. Credit GeoNames under CC BY 4.0 for its place data. The Open Government Licence does not cover the GeoNames contribution. [GeoNames](https://www.geonames.org/).
