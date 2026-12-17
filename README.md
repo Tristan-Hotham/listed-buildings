@@ -83,3 +83,5 @@ I wrote the text, with drafting and editing assistance from Claude (Anthropic), 
 ## Source terms
 
 The search and label file (data/places.json) combines OS Open Names and GeoNames. Contains OS data © Crown copyright and database right. Retain the year supplied with your OS Open Names edition. Credit GeoNames under CC BY 4.0 for its place data. The Open Government Licence does not cover the GeoNames contribution. [GeoNames](https://www.geonames.org/).
+
+[File-specific terms and current download](REUSE.md)
